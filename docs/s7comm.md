@@ -1,7 +1,7 @@
 # S7comm
 Siemens S7 (S7comm) protocol abilities for Caldera for OT.
 
-v1.0.0 released 3 Nov 2026
+v1.0.1 released 13 Dec 2026
 
 ## Overview
 The S7comm plugin provides __6__ unique abilities specific to the S7comm protocol. This is accomplished not through exploitation, but rather by leveraging native functionality within the protocol. S7comm is the proprietary Siemens S7 communication protocol (ISO-on-TCP, port 102) used by the S7-300/400/1200/1500 PLC families. It has no public specification; the abilities are implemented through the open-source python-snap7 library.
