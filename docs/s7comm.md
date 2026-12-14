@@ -10,7 +10,7 @@ The following table outlines MITRE ATT&CK for ICS coverage provided by the S7com
 
 |Collection|Discovery|Execution|Impair-Process-Control|Inhibit-Response-Function|
 |:--|:--|:--|:--|:--|
-|Monitor Process State|Remote System Discovery|Change Operating Mode|Modify Parameter|Device Restart/Shutdown|
+|Monitor Process State, Detect Operating Mode|Remote System Discovery|Change Operating Mode|Modify Parameter|Device Restart/Shutdown|
 
 ### Ability Overview Tables
 The following table(s) list each plugin ability by their corresponding tactic.
@@ -18,7 +18,7 @@ The following table(s) list each plugin ability by their corresponding tactic.
 #### Collection Abilities
 |Name|Tactic|Technique|Technique Id|
 |:--|:--|:--|:--|
-|[S7comm - Read CPU State](#s7comm---read-cpu-state)|collection|Monitor Process State|T0801|
+|[S7comm - Read CPU State](#s7comm---read-cpu-state)|collection|Detect Operating Mode|T0868|
 |[S7comm - Read Data Block](#s7comm---read-data-block)|collection|Monitor Process State|T0801|
 
 #### Discovery Abilities
