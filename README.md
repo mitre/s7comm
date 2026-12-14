@@ -22,7 +22,7 @@ fieldmanual, once the Caldera server is running.
 |---|---|---|
 | S7comm - Read Data Block | Collection | T0801 Monitor Process State |
 | S7comm - Read CPU State | Collection | T0868 Detect Operating Mode |
-| S7comm - Read System Status List | Discovery | T0846 Remote System Discovery |
+| S7comm - Read System Status List | Discovery | T0888 Remote System Information Discovery |
 | S7comm - Write Data Block | Impair Process Control | T0836 Modify Parameter |
 | S7comm - Stop CPU | Inhibit Response Function | T0816 Device Restart/Shutdown |
 | S7comm - Start CPU | Execution | T0858 Change Operating Mode |

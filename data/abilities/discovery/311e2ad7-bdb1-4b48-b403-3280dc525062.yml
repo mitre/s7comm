@@ -7,8 +7,8 @@
     (0x0011) or component identification (0x001c). Fingerprints the CPU - order
     number, hardware/firmware version - for target identification.
   tactic: discovery
-  technique_id: T0846
-  technique_name: Remote System Discovery
+  technique_id: T0888
+  technique_name: Remote System Information Discovery
   executors:
   - platform: linux
     name: sh
