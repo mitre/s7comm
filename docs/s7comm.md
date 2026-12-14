@@ -1,7 +1,7 @@
 # S7comm
 Siemens S7 (S7comm) protocol abilities for Caldera for OT.
 
-v1.0.0 released 3 Nov 2026
+v1.0.1 released 13 Dec 2026
 
 ## Overview
 The S7comm plugin provides __6__ unique abilities specific to the S7comm protocol. This is accomplished not through exploitation, but rather by leveraging native functionality within the protocol. S7comm is the proprietary Siemens S7 communication protocol (ISO-on-TCP, port 102) used by the S7-300/400/1200/1500 PLC families. It has no public specification; the abilities are implemented through the open-source python-snap7 library.
@@ -10,7 +10,7 @@ The following table outlines MITRE ATT&CK for ICS coverage provided by the S7com
 
 |Collection|Discovery|Execution|Impair-Process-Control|Inhibit-Response-Function|
 |:--|:--|:--|:--|:--|
-|Monitor Process State|Remote System Discovery|Change Operating Mode|Modify Parameter|Device Restart/Shutdown|
+|Monitor Process State, Detect Operating Mode|Remote System Information Discovery|Change Operating Mode|Modify Parameter|Device Restart/Shutdown|
 
 ### Ability Overview Tables
 The following table(s) list each plugin ability by their corresponding tactic.
@@ -18,13 +18,13 @@ The following table(s) list each plugin ability by their corresponding tactic.
 #### Collection Abilities
 |Name|Tactic|Technique|Technique Id|
 |:--|:--|:--|:--|
-|[S7comm - Read CPU State](#s7comm---read-cpu-state)|collection|Monitor Process State|T0801|
+|[S7comm - Read CPU State](#s7comm---read-cpu-state)|collection|Detect Operating Mode|T0868|
 |[S7comm - Read Data Block](#s7comm---read-data-block)|collection|Monitor Process State|T0801|
 
 #### Discovery Abilities
 |Name|Tactic|Technique|Technique Id|
 |:--|:--|:--|:--|
-|[S7comm - Read System Status List](#s7comm---read-system-status-list)|discovery|Remote System Discovery|T0846|
+|[S7comm - Read System Status List](#s7comm---read-system-status-list)|discovery|Remote System Information Discovery|T0888|
 
 #### Execution Abilities
 |Name|Tactic|Technique|Technique Id|

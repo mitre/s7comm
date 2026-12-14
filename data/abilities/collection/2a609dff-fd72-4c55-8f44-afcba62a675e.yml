@@ -6,8 +6,8 @@
     Read the run/stop state of a Siemens S7 CPU. Reveals whether the PLC is
     currently running its control program.
   tactic: collection
-  technique_id: T0801
-  technique_name: Monitor Process State
+  technique_id: T0868
+  technique_name: Detect Operating Mode
   executors:
   - platform: linux
     name: sh
